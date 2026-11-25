@@ -2,6 +2,8 @@
 
 By integrating this method, you can upload tickets to MaxStore.
 
+:red_square: :red_square: :red_square: Please note: Before integrating Support Hub Android SDK, please send the application package name of your integrated app to [maxstore-support@paxsz.com](mailto:maxstore-support@paxsz.com) by email.
+
 ### 1：**Check the appKey and appSecret that are the same with the web, and check again, and again, three times should be fine.**
 
 ### 2：Initialization of Sdk

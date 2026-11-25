@@ -10,6 +10,9 @@ This is the extention for the android sdk, which includes some special features 
 
 1. [SupportHub Tickets](docs/SupportHubApi.md)
 
+## Prerequisite
+Before integrating Support Hub Android SDK, please send the application package name of your integrated app to [maxstore-support@paxsz.com](mailto:maxstore-support@paxsz.com) by email.
+
 ## Requirements
 **Android SDK version**
 >SDK 21 or higher, depending on the terminal's paydroid version.

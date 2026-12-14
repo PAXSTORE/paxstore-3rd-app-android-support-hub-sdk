@@ -52,9 +52,7 @@ public class SupportHubApi extends BaseApi {
         request.setRequestMethod(SdkRequest.RequestMethod.MULTIPART_POST);
         MultipartBody.Builder builder = new MultipartBody.Builder()
                 .setType(MultipartBody.FORM);
-        if (imageFile == null || imageFile. isEmpty()) {
-            builder.addFormDataPart("photos", "");
-        } else {
+        if (imageFile != null && !imageFile.isEmpty()) {
             TicketNumberDto dto = new TicketNumberDto();
             if (imageFile.size() > CommonConstants.MIX_PICTURE_SIZE) {
                 dto.setBusinessCode(CommonConstants.MORE_PICTURE_SIZE_ERR_CODE);
